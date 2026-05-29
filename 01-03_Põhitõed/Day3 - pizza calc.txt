@@ -1,0 +1,28 @@
+# 🚨 Don't change the code below 👇
+print("Welcome to Python Pizza Deliveries!")
+size = input("What size pizza do you want? S, M, or L ")
+add_pepperoni = input("Do you want pepperoni? Y or N ")
+extra_cheese = input("Do you want extra cheese? Y or N ")
+# 🚨 Don't change the code above 👆
+
+#Write your code below this line 👇
+
+hind = 0
+
+if size == "S":
+    hind += 15
+elif size == "M":
+    hind += 20
+else:
+    hind += 25
+
+if add_pepperoni == "Y":
+    if size == "S":
+        hind += 2
+    else:
+        hind += 3
+
+if extra_cheese == "Y":
+    hind += 1
+
+print(f"Maksa {hind} eurot")
